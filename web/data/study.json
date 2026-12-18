@@ -1,0 +1,79 @@
+{
+  "study": "iron-pillar-vs-modern-corrosion",
+  "environments": [
+    {
+      "id": "delhi_mehrauli",
+      "name": "Delhi \u00b7 Mehrauli Pillar",
+      "state": "Delhi",
+      "rain_mm_yr": 575.0,
+      "rainy_days_yr": 39.0,
+      "temp_c": 25.2,
+      "chloride_mg_m2_d": 3,
+      "so2_ug_m3": 18,
+      "rh_pct": 54,
+      "note": "Inland semi-arid climate: low chloride spray lets high-P misawite/phosphate passivation lock in 1,600-year survival."
+    },
+    {
+      "id": "mumbai_coast",
+      "name": "Mumbai \u00b7 Marine Drive",
+      "state": "Maharashtra",
+      "rain_mm_yr": 2766.0,
+      "rainy_days_yr": 94.0,
+      "temp_c": 26.6,
+      "chloride_mg_m2_d": 180,
+      "so2_ug_m3": 24,
+      "rh_pct": 76,
+      "note": "Arabian Sea salt spray + monsoon humidity penetrate phosphate rust barriers aggressively."
+    },
+    {
+      "id": "konark_coast",
+      "name": "Konark \u00b7 Bay of Bengal",
+      "state": "Odisha",
+      "rain_mm_yr": 1448.0,
+      "rainy_days_yr": 57.0,
+      "temp_c": 26.9,
+      "chloride_mg_m2_d": 260,
+      "so2_ug_m3": 8,
+      "rh_pct": 79,
+      "note": "Severe coastal chloride (260 mg/m\u00b2\u00b7d): explains heavy flaking/corrosion on exposed 13th-century Sun Temple iron beams."
+    },
+    {
+      "id": "chennai_marina",
+      "name": "Chennai \u00b7 Marina Coast",
+      "state": "Tamil Nadu",
+      "rain_mm_yr": 1603.0,
+      "rainy_days_yr": 64.0,
+      "temp_c": 29.3,
+      "chloride_mg_m2_d": 210,
+      "so2_ug_m3": 16,
+      "rh_pct": 75,
+      "note": "Year-round warm coastal humidity and salt aerosols drive rapid ISO C5/CX carbon-steel corrosion."
+    },
+    {
+      "id": "jamshedpur_ind",
+      "name": "Jamshedpur \u00b7 Industrial Belt",
+      "state": "Jharkhand",
+      "rain_mm_yr": 1379.0,
+      "rainy_days_yr": 91.0,
+      "temp_c": 26.7,
+      "chloride_mg_m2_d": 8,
+      "so2_ug_m3": 68,
+      "rh_pct": 65,
+      "note": "Elevated industrial SO\u2082 (68 \u00b5g/m\u00b3) raises acid deposition even hundreds of km from the coast."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ISO 9223:2012 Atmospheric Corrosion Dose-Response",
+      "detail": "Standard carbon-steel first-year rate equation driven by SO\u2082 (\u00b5g/m\u00b3), Cl\u207b deposition (mg/m\u00b2\u00b7d), RH (%), and temperature (\u00b0C)."
+    },
+    {
+      "label": "IMD 0.25\u00b0 Rain & 1\u00b0 Temperature Grids (2015\u20132024)",
+      "detail": "Ten-year annual rainfall, rainy days (\u22652.5 mm), and annual mean temperature for Delhi, Mumbai, Konark, Chennai, and Jamshedpur."
+    },
+    {
+      "label": "IIT Kanpur (Balasubramaniam) Iron Pillar Metallurgy",
+      "detail": "High-phosphorus (~0.25% P) forge-welded wrought iron crystalline FePO\u2084\u00b7H\u2082O / \u03b4-FeOOH misawite passive layer kinetics vs. mild steel (0.02% P)."
+    }
+  ]
+}

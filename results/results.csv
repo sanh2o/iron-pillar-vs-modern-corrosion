@@ -1,0 +1,6 @@
+id,name,rain_mm,iso_cat,r1_um_yr,pillar_100y_mm,modern_100y_mm,pillar_1600y_mm,modern_1600y_mm
+"delhi_mehrauli","Delhi · Mehrauli Pillar","575","C2","13.6","0.03","0.24","0.08","1.35"
+"mumbai_coast","Mumbai · Marine Drive","2766","C5","108.1","2.73","4.67","20.10","45.15"
+"konark_coast","Konark · Bay of Bengal","1448","C5","137.6","3.48","6.59","25.60","67.64"
+"chennai_marina","Chennai · Marina Coast","1603","C5","119.5","3.02","5.72","22.24","58.74"
+"jamshedpur_ind","Jamshedpur · Industrial Belt","1379","C3","32.9","0.08","0.59","0.22","3.40"
